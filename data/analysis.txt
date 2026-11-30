@@ -1,36 +1,36 @@
-Dữ liệu lấy lúc (UTC): 2026-11-30T04:07:18.671992+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-11-30T06:05:34.804965+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 30/11 10:45 (giờ VN) | Giá: 3,698.15 (đã trừ offset GC-spot -9.05)
-ATR14: H4=51.29 H1=28.83 M15=13.06
+Nến cuối: 30/11 12:45 (giờ VN) | Giá: 3,682.72 (đã trừ offset GC-spot 2.78)
+ATR14: H4=51.89 H1=28.68 M15=13.71
 H4 xu hướng: TĂNG
-  H4 CHoCH giảm qua 4,029.85 lúc 11/11 19:00
-  H4 BOS giảm qua 3,844.25 lúc 18/11 07:00
-  H4 BOS giảm qua 3,511.95 lúc 25/11 19:00
-  H4 CHoCH tăng qua 3,700.05 lúc 30/11 03:00
-  Swing H4 gần nhất: đỉnh 3,740.35 | đáy 3,462.85 | EQ 3,601.60 | giá ở 85% (>50 premium, <50 discount)
+  H4 CHoCH giảm qua 4,018.02 lúc 11/11 19:00
+  H4 BOS giảm qua 3,832.42 lúc 18/11 07:00
+  H4 BOS giảm qua 3,500.12 lúc 25/11 19:00
+  H4 CHoCH tăng qua 3,688.22 lúc 30/11 03:00
+  Swing H4 gần nhất: đỉnh 3,728.52 | đáy 3,451.02 | EQ 3,589.77 | giá ở 83% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
-  H1 BOS giảm qua 3,541.45 lúc 25/11 12:00
-  H1 BOS giảm qua 3,520.35 lúc 25/11 20:00
-  H1 CHoCH tăng qua 3,576.45 lúc 26/11 02:00
-  H1 CUNG phía trên: 3,775.25 – 3,798.95 (tạo 18/11 21:00)
-  H1 CUNG phía trên: 4,057.35 – 4,064.35 (tạo 11/11 19:00)
-  H1 CUNG phía trên: 4,329.05 – 4,336.65 (tạo 26/09 03:00)
-  H1 CẦU phía dưới: 3,501.75 – 3,567.05 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,716.75 – 3,729.15 (tạo 30/11 08:15)
-  M15 CUNG phía trên: 3,876.35 – 3,880.35 (tạo 18/11 00:30)
-  M15 CUNG phía trên: 3,991.65 – 3,995.15 (tạo 12/11 13:15)
-  M15 CẦU phía dưới: 3,625.75 – 3,635.75 (tạo 26/11 11:30)
-  M15 CẦU phía dưới: 3,590.65 – 3,606.85 (tạo 26/11 08:45)
-Đỉnh/đáy 24h: 3,740.35 / 3,462.85
+  H1 BOS giảm qua 3,529.62 lúc 25/11 12:00
+  H1 BOS giảm qua 3,508.52 lúc 25/11 20:00
+  H1 CHoCH tăng qua 3,564.62 lúc 26/11 02:00
+  H1 CUNG phía trên: 3,763.42 – 3,787.12 (tạo 18/11 21:00)
+  H1 CUNG phía trên: 4,045.52 – 4,052.52 (tạo 11/11 19:00)
+  H1 CUNG phía trên: 4,317.22 – 4,324.82 (tạo 26/09 03:00)
+  H1 CẦU phía dưới: 3,489.92 – 3,555.22 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,691.72 – 3,700.72 (tạo 30/11 12:00)
+  M15 CUNG phía trên: 3,704.92 – 3,717.32 (tạo 30/11 08:15)
+  M15 CUNG phía trên: 3,864.52 – 3,868.52 (tạo 18/11 00:30)
+  M15 CẦU phía dưới: 3,613.92 – 3,623.92 (tạo 26/11 11:30)
+  M15 CẦU phía dưới: 3,578.82 – 3,595.02 (tạo 26/11 08:45)
+Đỉnh/đáy 24h: 3,728.52 / 3,451.02
 ===== EURUSD =====
-Nến cuối: 30/11 11:00 (giờ VN) | Giá: 1.09206
-ATR14: H4=0.00158 H1=0.00071 M15=0.00042
+Nến cuối: 30/11 13:00 (giờ VN) | Giá: 1.09182
+ATR14: H4=0.00164 H1=0.00069 M15=0.00030
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.10485 lúc 13/11 19:00
   H4 BOS giảm qua 1.09721 lúc 18/11 15:00
   H4 BOS giảm qua 1.09577 lúc 23/11 19:00
   H4 BOS giảm qua 1.09349 lúc 30/11 07:00
-  Swing H4 gần nhất: đỉnh 1.09878 | đáy 1.09075 | EQ 1.09477 | giá ở 16% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.09878 | đáy 1.09075 | EQ 1.09477 | giá ở 13% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 CHoCH giảm qua 1.09721 lúc 27/11 07:00
   H1 CHoCH tăng qua 1.09769 lúc 27/11 09:00
@@ -41,16 +41,16 @@ H1 xu hướng: GIẢM
   M15 CUNG phía trên: 1.09385 – 1.09385 (tạo 28/11 05:15)
   M15 CUNG phía trên: 1.09517 – 1.09565 (tạo 27/11 21:30)
   M15 CUNG phía trên: 1.10266 – 1.10327 (tạo 16/11 16:00)
-Đỉnh/đáy 24h: 1.09878 / 1.09075
+Đỉnh/đáy 24h: 1.09854 / 1.09075
 ===== GBPUSD =====
-Nến cuối: 30/11 11:00 (giờ VN) | Giá: 1.30851
-ATR14: H4=0.00183 H1=0.00081 M15=0.00041
+Nến cuối: 30/11 13:00 (giờ VN) | Giá: 1.30846
+ATR14: H4=0.00187 H1=0.00075 M15=0.00028
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.31693 lúc 18/11 15:00
   H4 BOS giảm qua 1.30763 lúc 23/11 19:00
   H4 CHoCH tăng qua 1.31297 lúc 27/11 15:00
   H4 CHoCH giảm qua 1.30941 lúc 30/11 07:00
-  Swing H4 gần nhất: đỉnh 1.31351 | đáy 1.30739 | EQ 1.31045 | giá ở 18% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.31351 | đáy 1.30739 | EQ 1.31045 | giá ở 17% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 BOS tăng qua 1.31234 lúc 27/11 09:00
   H1 CHoCH giảm qua 1.31172 lúc 27/11 21:00
