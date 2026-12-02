@@ -1,35 +1,35 @@
-Dữ liệu lấy lúc (UTC): 2026-12-02T11:05:38.507728+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-02T11:15:36.423690+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 02/12 17:45 (giờ VN) | Giá: 3,628.69 (đã trừ offset GC-spot 28.81)
-ATR14: H4=33.14 H1=15.74 M15=6.09
+Nến cuối: 02/12 18:00 (giờ VN) | Giá: 3,627.99 (đã trừ offset GC-spot 24.91)
+ATR14: H4=33.14 H1=15.29 M15=5.94
 H4 xu hướng: GIẢM
-  H4 BOS giảm qua 3,806.39 lúc 18/11 07:00
-  H4 BOS giảm qua 3,474.09 lúc 25/11 19:00
-  H4 CHoCH tăng qua 3,662.19 lúc 30/11 03:00
-  H4 CHoCH giảm qua 3,584.29 lúc 02/12 07:00
-  Swing H4 gần nhất: đỉnh 3,675.39 | đáy 3,565.99 | EQ 3,620.69 | giá ở 57% (>50 premium, <50 discount)
+  H4 BOS giảm qua 3,810.29 lúc 18/11 07:00
+  H4 BOS giảm qua 3,477.99 lúc 25/11 19:00
+  H4 CHoCH tăng qua 3,666.09 lúc 30/11 03:00
+  H4 CHoCH giảm qua 3,588.19 lúc 02/12 07:00
+  Swing H4 gần nhất: đỉnh 3,679.29 | đáy 3,569.89 | EQ 3,624.59 | giá ở 53% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
-  H1 CHoCH tăng qua 3,658.09 lúc 01/12 19:00
-  H1 CHoCH giảm qua 3,591.59 lúc 02/12 06:00
-  H1 CHoCH tăng qua 3,615.89 lúc 02/12 15:00
-  H1 CUNG phía trên: 3,737.39 – 3,761.09 (tạo 18/11 21:00)
-  H1 CUNG phía trên: 4,019.49 – 4,026.49 (tạo 11/11 19:00)
-  H1 CUNG phía trên: 4,291.19 – 4,298.79 (tạo 26/09 03:00)
-  H1 CẦU phía dưới: 3,463.89 – 3,529.19 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,678.89 – 3,691.29 (tạo 30/11 08:15)
-  M15 CUNG phía trên: 3,838.49 – 3,842.49 (tạo 18/11 00:30)
-  M15 CUNG phía trên: 3,953.79 – 3,957.29 (tạo 12/11 13:15)
-  M15 CẦU phía dưới: 3,569.39 – 3,577.59 (tạo 02/12 10:30)
-Đỉnh/đáy 24h: 3,675.39 / 3,565.99
+  H1 CHoCH tăng qua 3,661.99 lúc 01/12 19:00
+  H1 CHoCH giảm qua 3,595.49 lúc 02/12 06:00
+  H1 CHoCH tăng qua 3,619.79 lúc 02/12 15:00
+  H1 CUNG phía trên: 3,741.29 – 3,764.99 (tạo 18/11 21:00)
+  H1 CUNG phía trên: 4,023.39 – 4,030.39 (tạo 11/11 19:00)
+  H1 CUNG phía trên: 4,295.09 – 4,302.69 (tạo 26/09 03:00)
+  H1 CẦU phía dưới: 3,467.79 – 3,533.09 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,682.79 – 3,695.19 (tạo 30/11 08:15)
+  M15 CUNG phía trên: 3,842.39 – 3,846.39 (tạo 18/11 00:30)
+  M15 CUNG phía trên: 3,957.69 – 3,961.19 (tạo 12/11 13:15)
+  M15 CẦU phía dưới: 3,573.29 – 3,581.49 (tạo 02/12 10:30)
+Đỉnh/đáy 24h: 3,679.29 / 3,569.89
 ===== EURUSD =====
-Nến cuối: 02/12 18:00 (giờ VN) | Giá: 1.08613
-ATR14: H4=0.00218 H1=0.00071 M15=0.00062
+Nến cuối: 02/12 18:15 (giờ VN) | Giá: 1.08637
+ATR14: H4=0.00218 H1=0.00072 M15=0.00061
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.09721 lúc 18/11 15:00
   H4 BOS giảm qua 1.09577 lúc 23/11 19:00
   H4 BOS giảm qua 1.09349 lúc 30/11 07:00
   H4 BOS giảm qua 1.08672 lúc 01/12 23:00
-  Swing H4 gần nhất: đỉnh 1.09278 | đáy 1.08542 | EQ 1.08910 | giá ở 10% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.09278 | đáy 1.08542 | EQ 1.08910 | giá ở 13% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 BOS tăng qua 1.09004 lúc 01/12 14:00
   H1 CHoCH giảm qua 1.08897 lúc 01/12 21:00
@@ -42,18 +42,18 @@ H1 xu hướng: GIẢM
   M15 CUNG phía trên: 1.10266 – 1.10327 (tạo 16/11 16:00)
 Đỉnh/đáy 24h: 1.09242 / 1.08542
 ===== GBPUSD =====
-Nến cuối: 02/12 18:00 (giờ VN) | Giá: 1.30171
-ATR14: H4=0.00233 H1=0.00065 M15=0.00042
+Nến cuối: 02/12 18:15 (giờ VN) | Giá: 1.30220
+ATR14: H4=0.00233 H1=0.00068 M15=0.00043
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.30763 lúc 23/11 19:00
   H4 CHoCH tăng qua 1.31297 lúc 27/11 15:00
   H4 CHoCH giảm qua 1.30941 lúc 30/11 07:00
   H4 BOS giảm qua 1.30163 lúc 01/12 23:00
-  Swing H4 gần nhất: đỉnh 1.30919 | đáy 1.30113 | EQ 1.30516 | giá ở 7% (>50 premium, <50 discount)
-H1 xu hướng: GIẢM
-  H1 BOS giảm qua 1.30739 lúc 30/11 14:00
+  Swing H4 gần nhất: đỉnh 1.30919 | đáy 1.30113 | EQ 1.30516 | giá ở 13% (>50 premium, <50 discount)
+H1 xu hướng: TĂNG
   H1 CHoCH tăng qua 1.30591 lúc 01/12 14:00
   H1 CHoCH giảm qua 1.30467 lúc 01/12 20:00
+  H1 CHoCH tăng qua 1.30205 lúc 02/12 18:00
   H1 CUNG phía trên: 1.30688 – 1.30815 (tạo 01/12 18:00)
   H1 CUNG phía trên: 1.31268 – 1.31351 (tạo 27/11 19:00)
   H1 CUNG phía trên: 1.31456 – 1.31638 (tạo 19/11 20:00)
