@@ -1,7 +1,9 @@
 {
-  "fetched_utc": "2026-12-04T11:15:35.869765+00:00",
-  "errors": [],
-  "gold_spot": 3649.26001,
-  "gold_future_last": 3669.10009765625,
-  "gold_offset_future_minus_spot": 19.84
+  "fetched_utc": "2026-12-04T11:30:04.041880+00:00",
+  "errors": [
+    "calendar: HTTP Error 429: Too Many Requests"
+  ],
+  "gold_spot": 3651.870117,
+  "gold_future_last": 3673.89990234375,
+  "gold_offset_future_minus_spot": 22.03
 }
