@@ -1,24 +1,24 @@
-Dữ liệu lấy lúc (UTC): 2026-12-06T21:45:35.338160+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-06T23:05:40.251694+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 05/12 04:45 (giờ VN) | Giá: 3,795.15 (đã trừ offset GC-spot -11.85)
+Nến cuối: 05/12 04:45 (giờ VN) | Giá: 3,787.99 (đã trừ offset GC-spot -4.69)
 ATR14: H4=52.02 H1=25.33 M15=10.93
 H4 xu hướng: TĂNG
-  H4 CHoCH tăng qua 3,702.85 lúc 30/11 03:00
-  H4 CHoCH giảm qua 3,624.95 lúc 02/12 07:00
-  H4 CHoCH tăng qua 3,717.85 lúc 03/12 15:00
-  H4 BOS tăng qua 3,815.45 lúc 04/12 23:00
-  Swing H4 gần nhất: đỉnh 3,833.65 | đáy 3,665.75 | EQ 3,749.70 | giá ở 77% (>50 premium, <50 discount)
+  H4 CHoCH tăng qua 3,695.69 lúc 30/11 03:00
+  H4 CHoCH giảm qua 3,617.79 lúc 02/12 07:00
+  H4 CHoCH tăng qua 3,710.69 lúc 03/12 15:00
+  H4 BOS tăng qua 3,808.29 lúc 04/12 23:00
+  Swing H4 gần nhất: đỉnh 3,826.49 | đáy 3,658.59 | EQ 3,742.54 | giá ở 77% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
-  H1 BOS tăng qua 3,716.35 lúc 03/12 13:00
-  H1 CHoCH giảm qua 3,682.05 lúc 04/12 12:00
-  H1 CHoCH tăng qua 3,790.55 lúc 04/12 23:00
-  H1 CUNG phía trên: 4,060.15 – 4,067.15 (tạo 11/11 19:00)
-  H1 CẦU phía dưới: 3,665.95 – 3,693.75 (tạo 04/12 19:00)
-  H1 CẦU phía dưới: 3,504.55 – 3,569.85 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,879.15 – 3,883.15 (tạo 18/11 00:30)
-  M15 CẦU phía dưới: 3,748.05 – 3,764.25 (tạo 04/12 22:15)
-  M15 CẦU phía dưới: 3,610.05 – 3,618.25 (tạo 02/12 10:30)
-Đỉnh/đáy 24h: 3,833.65 / 3,665.75
+  H1 BOS tăng qua 3,709.19 lúc 03/12 13:00
+  H1 CHoCH giảm qua 3,674.89 lúc 04/12 12:00
+  H1 CHoCH tăng qua 3,783.39 lúc 04/12 23:00
+  H1 CUNG phía trên: 4,052.99 – 4,059.99 (tạo 11/11 19:00)
+  H1 CẦU phía dưới: 3,658.79 – 3,686.59 (tạo 04/12 19:00)
+  H1 CẦU phía dưới: 3,497.39 – 3,562.69 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,871.99 – 3,875.99 (tạo 18/11 00:30)
+  M15 CẦU phía dưới: 3,740.89 – 3,757.09 (tạo 04/12 22:15)
+  M15 CẦU phía dưới: 3,602.89 – 3,611.09 (tạo 02/12 10:30)
+Đỉnh/đáy 24h: 3,826.49 / 3,658.59
 ===== EURUSD =====
 Nến cuối: 05/12 05:15 (giờ VN) | Giá: 1.08295
 ATR14: H4=0.00203 H1=0.00129 M15=0.00022
