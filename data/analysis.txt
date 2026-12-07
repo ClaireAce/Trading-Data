@@ -1,34 +1,34 @@
-Dữ liệu lấy lúc (UTC): 2026-12-07T19:04:12.994953+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-07T21:05:33.997854+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 08/12 01:45 (giờ VN) | Giá: 3,760.24 (đã trừ offset GC-spot 23.76)
-ATR14: H4=48.49 H1=20.11 M15=8.13
+Nến cuối: 08/12 03:45 (giờ VN) | Giá: 3,779.80 (đã trừ offset GC-spot 23.0)
+ATR14: H4=47.46 H1=19.40 M15=6.69
 H4 xu hướng: TĂNG
-  H4 CHoCH tăng qua 3,667.24 lúc 30/11 03:00
-  H4 CHoCH giảm qua 3,589.34 lúc 02/12 07:00
-  H4 CHoCH tăng qua 3,682.24 lúc 03/12 15:00
-  H4 BOS tăng qua 3,779.84 lúc 04/12 23:00
-  Swing H4 gần nhất: đỉnh 3,824.04 | đáy 3,630.14 | EQ 3,727.09 | giá ở 67% (>50 premium, <50 discount)
+  H4 CHoCH tăng qua 3,668.00 lúc 30/11 03:00
+  H4 CHoCH giảm qua 3,590.10 lúc 02/12 07:00
+  H4 CHoCH tăng qua 3,683.00 lúc 03/12 15:00
+  H4 BOS tăng qua 3,780.60 lúc 04/12 23:00
+  Swing H4 gần nhất: đỉnh 3,824.80 | đáy 3,630.90 | EQ 3,727.85 | giá ở 77% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
-  H1 BOS tăng qua 3,680.74 lúc 03/12 13:00
-  H1 CHoCH giảm qua 3,646.44 lúc 04/12 12:00
-  H1 CHoCH tăng qua 3,754.94 lúc 04/12 23:00
-  H1 CUNG phía trên: 4,024.54 – 4,031.54 (tạo 11/11 19:00)
-  H1 CẦU phía dưới: 3,630.34 – 3,658.14 (tạo 04/12 19:00)
-  H1 CẦU phía dưới: 3,468.94 – 3,534.24 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,843.54 – 3,847.54 (tạo 18/11 00:30)
-  M15 CẦU phía dưới: 3,750.74 – 3,755.04 (tạo 08/12 01:00)
-  M15 CẦU phía dưới: 3,712.44 – 3,728.64 (tạo 04/12 22:15)
-  M15 CẦU phía dưới: 3,574.44 – 3,582.64 (tạo 02/12 10:30)
-Đỉnh/đáy 24h: 3,824.04 / 3,747.84
+  H1 BOS tăng qua 3,681.50 lúc 03/12 13:00
+  H1 CHoCH giảm qua 3,647.20 lúc 04/12 12:00
+  H1 CHoCH tăng qua 3,755.70 lúc 04/12 23:00
+  H1 CUNG phía trên: 4,025.30 – 4,032.30 (tạo 11/11 19:00)
+  H1 CẦU phía dưới: 3,631.10 – 3,658.90 (tạo 04/12 19:00)
+  H1 CẦU phía dưới: 3,469.70 – 3,535.00 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,844.30 – 3,848.30 (tạo 18/11 00:30)
+  M15 CẦU phía dưới: 3,751.50 – 3,755.80 (tạo 08/12 01:00)
+  M15 CẦU phía dưới: 3,713.20 – 3,729.40 (tạo 04/12 22:15)
+  M15 CẦU phía dưới: 3,575.20 – 3,583.40 (tạo 02/12 10:30)
+Đỉnh/đáy 24h: 3,824.80 / 3,748.60
 ===== EURUSD =====
-Nến cuối: 08/12 02:00 (giờ VN) | Giá: 1.08767
-ATR14: H4=0.00217 H1=0.00122 M15=0.00041
+Nến cuối: 08/12 04:00 (giờ VN) | Giá: 1.08731
+ATR14: H4=0.00200 H1=0.00118 M15=0.00030
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.09577 lúc 23/11 19:00
   H4 BOS giảm qua 1.09349 lúc 30/11 07:00
   H4 BOS giảm qua 1.08672 lúc 01/12 23:00
   H4 CHoCH tăng qua 1.08589 lúc 07/12 15:00
-  Swing H4 gần nhất: đỉnh 1.08814 | đáy 1.07956 | EQ 1.08385 | giá ở 94% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.08814 | đáy 1.07956 | EQ 1.08385 | giá ở 90% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 CHoCH tăng qua 1.08190 lúc 04/12 20:00
   H1 CHoCH giảm qua 1.08284 lúc 07/12 08:00
@@ -39,18 +39,17 @@ H1 xu hướng: TĂNG
   M15 CUNG phía trên: 1.09385 – 1.09385 (tạo 28/11 05:15)
   M15 CUNG phía trên: 1.09517 – 1.09565 (tạo 27/11 21:30)
   M15 CUNG phía trên: 1.10266 – 1.10327 (tạo 16/11 16:00)
-  M15 CẦU phía dưới: 1.08672 – 1.08707 (tạo 08/12 00:30)
   M15 CẦU phía dưới: 1.08038 – 1.08050 (tạo 04/12 20:00)
 Đỉnh/đáy 24h: 1.08814 / 1.08190
 ===== GBPUSD =====
-Nến cuối: 08/12 02:00 (giờ VN) | Giá: 1.29993
-ATR14: H4=0.00231 H1=0.00133 M15=0.00057
+Nến cuối: 08/12 04:00 (giờ VN) | Giá: 1.29966
+ATR14: H4=0.00214 H1=0.00131 M15=0.00036
 H4 xu hướng: GIẢM
   H4 CHoCH giảm qua 1.30941 lúc 30/11 07:00
   H4 BOS giảm qua 1.30163 lúc 01/12 23:00
   H4 BOS giảm qua 1.30113 lúc 03/12 07:00
   H4 BOS giảm qua 1.29544 lúc 04/12 11:00
-  Swing H4 gần nhất: đỉnh 1.30113 | đáy 1.29772 | EQ 1.29943 | giá ở 65% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.30210 | đáy 1.29794 | EQ 1.30002 | giá ở 41% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 BOS giảm qua 1.29572 lúc 04/12 12:00
   H1 CHoCH tăng qua 1.29912 lúc 04/12 21:00
@@ -68,3 +67,4 @@ H1 xu hướng: TĂNG
 Thu 10/12 02:00 USD Federal Funds Rate | dự báo 4.25% | trước 4.00%
 Thu 10/12 02:00 USD FOMC Economic Projections | dự báo - | trước -
 Thu 10/12 02:00 USD FOMC Statement | dự báo - | trước -
+Thu 10/12 02:30 USD FOMC Press Conference | dự báo - | trước -
