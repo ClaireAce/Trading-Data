@@ -1,34 +1,34 @@
-Dữ liệu lấy lúc (UTC): 2026-12-09T11:30:49.282161+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-09T11:45:32.388540+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 09/12 18:15 (giờ VN) | Giá: 3,777.85 (đã trừ offset GC-spot 24.05)
-ATR14: H4=29.84 H1=17.36 M15=8.06
+Nến cuối: 09/12 18:30 (giờ VN) | Giá: 3,776.85 (đã trừ offset GC-spot 23.65)
+ATR14: H4=29.84 H1=17.38 M15=7.59
 H4 xu hướng: TĂNG
-  H4 CHoCH tăng qua 3,666.95 lúc 30/11 03:00
-  H4 CHoCH giảm qua 3,589.05 lúc 02/12 07:00
-  H4 CHoCH tăng qua 3,681.95 lúc 03/12 15:00
-  H4 BOS tăng qua 3,779.55 lúc 04/12 23:00
-  Swing H4 gần nhất: đỉnh 3,802.25 | đáy 3,747.55 | EQ 3,774.90 | giá ở 55% (>50 premium, <50 discount)
+  H4 CHoCH tăng qua 3,667.35 lúc 30/11 03:00
+  H4 CHoCH giảm qua 3,589.45 lúc 02/12 07:00
+  H4 CHoCH tăng qua 3,682.35 lúc 03/12 15:00
+  H4 BOS tăng qua 3,779.95 lúc 04/12 23:00
+  Swing H4 gần nhất: đỉnh 3,802.65 | đáy 3,747.95 | EQ 3,775.30 | giá ở 53% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
-  H1 CHoCH giảm qua 3,646.15 lúc 04/12 12:00
-  H1 CHoCH tăng qua 3,754.65 lúc 04/12 23:00
-  H1 CHoCH giảm qua 3,757.45 lúc 09/12 06:00
-  H1 CUNG phía trên: 4,024.25 – 4,031.25 (tạo 11/11 19:00)
-  H1 CẦU phía dưới: 3,630.05 – 3,657.85 (tạo 04/12 19:00)
-  H1 CẦU phía dưới: 3,468.65 – 3,533.95 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,843.25 – 3,847.25 (tạo 18/11 00:30)
-  M15 CẦU phía dưới: 3,756.75 – 3,766.65 (tạo 09/12 15:15)
-  M15 CẦU phía dưới: 3,712.15 – 3,728.35 (tạo 04/12 22:15)
-  M15 CẦU phía dưới: 3,574.15 – 3,582.35 (tạo 02/12 10:30)
-Đỉnh/đáy 24h: 3,802.25 / 3,736.45
+  H1 CHoCH giảm qua 3,646.55 lúc 04/12 12:00
+  H1 CHoCH tăng qua 3,755.05 lúc 04/12 23:00
+  H1 CHoCH giảm qua 3,757.85 lúc 09/12 06:00
+  H1 CUNG phía trên: 4,024.65 – 4,031.65 (tạo 11/11 19:00)
+  H1 CẦU phía dưới: 3,630.45 – 3,658.25 (tạo 04/12 19:00)
+  H1 CẦU phía dưới: 3,469.05 – 3,534.35 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,843.65 – 3,847.65 (tạo 18/11 00:30)
+  M15 CẦU phía dưới: 3,757.15 – 3,767.05 (tạo 09/12 15:15)
+  M15 CẦU phía dưới: 3,712.55 – 3,728.75 (tạo 04/12 22:15)
+  M15 CẦU phía dưới: 3,574.55 – 3,582.75 (tạo 02/12 10:30)
+Đỉnh/đáy 24h: 3,802.65 / 3,736.85
 ===== EURUSD =====
-Nến cuối: 09/12 18:30 (giờ VN) | Giá: 1.08637
+Nến cuối: 09/12 18:45 (giờ VN) | Giá: 1.08672
 ATR14: H4=0.00191 H1=0.00074 M15=0.00038
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.09577 lúc 23/11 19:00
   H4 BOS giảm qua 1.09349 lúc 30/11 07:00
   H4 BOS giảm qua 1.08672 lúc 01/12 23:00
   H4 CHoCH tăng qua 1.08589 lúc 07/12 15:00
-  Swing H4 gần nhất: đỉnh 1.08778 | đáy 1.08389 | EQ 1.08584 | giá ở 64% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.08778 | đáy 1.08389 | EQ 1.08584 | giá ở 73% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 CHoCH giảm qua 1.08684 lúc 08/12 11:00
   H1 BOS giảm qua 1.08625 lúc 08/12 15:00
@@ -36,21 +36,21 @@ H1 xu hướng: GIẢM
   H1 CUNG phía trên: 1.09111 – 1.09242 (tạo 01/12 19:00)
   H1 CUNG phía trên: 1.09999 – 1.10084 (tạo 23/11 14:00)
   H1 CUNG phía trên: 1.10791 – 1.11000 (tạo 12/11 20:00)
-  M15 CUNG phía trên: 1.08648 – 1.08707 (tạo 09/12 18:00)
   M15 CUNG phía trên: 1.09385 – 1.09385 (tạo 28/11 05:15)
   M15 CUNG phía trên: 1.09517 – 1.09565 (tạo 27/11 21:30)
+  M15 CUNG phía trên: 1.10266 – 1.10327 (tạo 16/11 16:00)
   M15 CẦU phía dưới: 1.08483 – 1.08530 (tạo 08/12 22:15)
   M15 CẦU phía dưới: 1.08038 – 1.08050 (tạo 04/12 20:00)
 Đỉnh/đáy 24h: 1.08778 / 1.08389
 ===== GBPUSD =====
-Nến cuối: 09/12 18:30 (giờ VN) | Giá: 1.30190
+Nến cuối: 09/12 18:45 (giờ VN) | Giá: 1.30234
 ATR14: H4=0.00193 H1=0.00087 M15=0.00044
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.30163 lúc 01/12 23:00
   H4 BOS giảm qua 1.30113 lúc 03/12 07:00
   H4 BOS giảm qua 1.29544 lúc 04/12 11:00
   H4 CHoCH tăng qua 1.30210 lúc 09/12 11:00
-  Swing H4 gần nhất: đỉnh 1.30295 | đáy 1.29801 | EQ 1.30048 | giá ở 79% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.30295 | đáy 1.29801 | EQ 1.30048 | giá ở 88% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 BOS tăng qua 1.30193 lúc 09/12 08:00
   H1 CHoCH giảm qua 1.30090 lúc 09/12 13:00
