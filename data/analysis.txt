@@ -1,33 +1,32 @@
-Dữ liệu lấy lúc (UTC): 2026-12-09T20:40:46.294947+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-09T21:05:30.128862+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 10/12 03:30 (giờ VN) | Giá: 3,782.05 (đã trừ offset GC-spot 16.65)
-ATR14: H4=36.97 H1=24.56 M15=22.13
+Nến cuối: 10/12 03:45 (giờ VN) | Giá: 3,846.24 (đã trừ offset GC-spot 23.46)
+ATR14: H4=39.98 H1=27.57 M15=27.96
 H4 xu hướng: TĂNG
-  H4 CHoCH tăng qua 3,674.35 lúc 30/11 03:00
-  H4 CHoCH giảm qua 3,596.45 lúc 02/12 07:00
-  H4 CHoCH tăng qua 3,689.35 lúc 03/12 15:00
-  H4 BOS tăng qua 3,786.95 lúc 04/12 23:00
-  Swing H4 gần nhất: đỉnh 3,825.05 | đáy 3,743.85 | EQ 3,784.45 | giá ở 47% (>50 premium, <50 discount)
+  H4 CHoCH giảm qua 3,589.64 lúc 02/12 07:00
+  H4 CHoCH tăng qua 3,682.54 lúc 03/12 15:00
+  H4 BOS tăng qua 3,780.14 lúc 04/12 23:00
+  H4 BOS tăng qua 3,802.84 lúc 10/12 03:00
+  Swing H4 gần nhất: đỉnh 3,850.14 | đáy 3,737.04 | EQ 3,793.59 | giá ở 97% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
-  H1 CHoCH tăng qua 3,762.05 lúc 04/12 23:00
-  H1 CHoCH giảm qua 3,764.85 lúc 09/12 06:00
-  H1 CHoCH tăng qua 3,795.95 lúc 09/12 21:00
-  H1 CUNG phía trên: 4,031.65 – 4,038.65 (tạo 11/11 19:00)
-  H1 CẦU phía dưới: 3,637.45 – 3,665.25 (tạo 04/12 19:00)
-  H1 CẦU phía dưới: 3,476.05 – 3,541.35 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,850.65 – 3,854.65 (tạo 18/11 00:30)
-  M15 CẦU phía dưới: 3,724.75 – 3,746.75 (tạo 10/12 02:15)
-  M15 CẦU phía dưới: 3,581.55 – 3,589.75 (tạo 02/12 10:30)
-Đỉnh/đáy 24h: 3,825.05 / 3,723.35
+  H1 CHoCH giảm qua 3,758.04 lúc 09/12 06:00
+  H1 CHoCH tăng qua 3,789.14 lúc 09/12 21:00
+  H1 BOS tăng qua 3,818.24 lúc 10/12 03:00
+  H1 CUNG phía trên: 4,024.84 – 4,031.84 (tạo 11/11 19:00)
+  H1 CẦU phía dưới: 3,630.64 – 3,658.44 (tạo 04/12 19:00)
+  H1 CẦU phía dưới: 3,469.24 – 3,534.54 (tạo 26/11 00:00)
+  M15 CẦU phía dưới: 3,717.94 – 3,739.94 (tạo 10/12 02:15)
+  M15 CẦU phía dưới: 3,574.74 – 3,582.94 (tạo 02/12 10:30)
+Đỉnh/đáy 24h: 3,850.14 / 3,716.54
 ===== EURUSD =====
-Nến cuối: 10/12 03:30 (giờ VN) | Giá: 1.08755
-ATR14: H4=0.00220 H1=0.00153 M15=0.00141
+Nến cuối: 10/12 04:00 (giờ VN) | Giá: 1.08909
+ATR14: H4=0.00223 H1=0.00149 M15=0.00149
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.09349 lúc 30/11 07:00
   H4 BOS giảm qua 1.08672 lúc 01/12 23:00
   H4 CHoCH tăng qua 1.08589 lúc 07/12 15:00
   H4 BOS tăng qua 1.08814 lúc 09/12 19:00
-  Swing H4 gần nhất: đỉnh 1.08944 | đáy 1.08389 | EQ 1.08667 | giá ở 66% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.08944 | đáy 1.08389 | EQ 1.08667 | giá ở 94% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 BOS giảm qua 1.08625 lúc 08/12 15:00
   H1 BOS giảm qua 1.08613 lúc 09/12 13:00
@@ -42,14 +41,14 @@ H1 xu hướng: TĂNG
   M15 CẦU phía dưới: 1.08038 – 1.08050 (tạo 04/12 20:00)
 Đỉnh/đáy 24h: 1.08944 / 1.08178
 ===== GBPUSD =====
-Nến cuối: 10/12 03:30 (giờ VN) | Giá: 1.30361
-ATR14: H4=0.00254 H1=0.00185 M15=0.00164
+Nến cuối: 10/12 04:00 (giờ VN) | Giá: 1.30521
+ATR14: H4=0.00256 H1=0.00174 M15=0.00174
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.30163 lúc 01/12 23:00
   H4 BOS giảm qua 1.30113 lúc 03/12 07:00
   H4 BOS giảm qua 1.29544 lúc 04/12 11:00
   H4 CHoCH tăng qua 1.30210 lúc 09/12 11:00
-  Swing H4 gần nhất: đỉnh 1.30623 | đáy 1.29801 | EQ 1.30212 | giá ở 68% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.30623 | đáy 1.29801 | EQ 1.30212 | giá ở 88% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 BOS tăng qua 1.30193 lúc 09/12 08:00
   H1 CHoCH giảm qua 1.30090 lúc 09/12 13:00
@@ -65,9 +64,6 @@ H1 xu hướng: TĂNG
   M15 CẦU phía dưới: 1.29482 – 1.29539 (tạo 04/12 20:00)
 Đỉnh/đáy 24h: 1.30623 / 1.29724
 ===== TIN ĐỎ (USD/EUR/GBP) 48h tới, giờ VN =====
-Thu 10/12 02:00 USD Federal Funds Rate | dự báo 4.25% | trước 4.00%
-Thu 10/12 02:00 USD FOMC Economic Projections | dự báo - | trước -
-Thu 10/12 02:00 USD FOMC Statement | dự báo - | trước -
 Thu 10/12 02:30 USD FOMC Press Conference | dự báo - | trước -
 Thu 10/12 20:30 USD Core CPI m/m | dự báo 0.2% | trước 0.3%
 Thu 10/12 20:30 USD Core CPI y/y | dự báo 2.9% | trước 2.6%
