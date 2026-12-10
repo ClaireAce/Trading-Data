@@ -1,7 +1,7 @@
-Dữ liệu lấy lúc (UTC): 2026-12-10T11:13:34.814611+00:00 | lỗi: ['gold spot: gold-api: HTTP Error 404: Not Found; stooq: HTTP Error 404: Not Found']
+Dữ liệu lấy lúc (UTC): 2026-12-10T11:15:34.751853+00:00 | lỗi: ['gold spot: gold-api: HTTP Error 404: Not Found; stooq: HTTP Error 404: Not Found']
 ===== XAUUSD =====
-Nến cuối: 10/12 18:00 (giờ VN) | Giá: 3,798.30
-ATR14: H4=44.75 H1=24.80 M15=9.14
+Nến cuối: 10/12 18:00 (giờ VN) | Giá: 3,797.70
+ATR14: H4=44.75 H1=24.82 M15=9.16
 H4 xu hướng: TĂNG
   H4 CHoCH giảm qua 3,613.10 lúc 02/12 07:00
   H4 CHoCH tăng qua 3,706.00 lúc 03/12 15:00
@@ -20,14 +20,14 @@ H1 xu hướng: TĂNG
   M15 CẦU phía dưới: 3,598.20 – 3,606.40 (tạo 02/12 10:30)
 Đỉnh/đáy 24h: 3,881.20 / 3,740.00
 ===== EURUSD =====
-Nến cuối: 10/12 18:00 (giờ VN) | Giá: 1.08767
-ATR14: H4=0.00246 H1=0.00118 M15=0.00069
+Nến cuối: 10/12 18:15 (giờ VN) | Giá: 1.08778
+ATR14: H4=0.00247 H1=0.00119 M15=0.00063
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.09349 lúc 30/11 07:00
   H4 BOS giảm qua 1.08672 lúc 01/12 23:00
   H4 CHoCH tăng qua 1.08589 lúc 07/12 15:00
   H4 BOS tăng qua 1.08814 lúc 09/12 19:00
-  Swing H4 gần nhất: đỉnh 1.09004 | đáy 1.08178 | EQ 1.08591 | giá ở 71% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.09004 | đáy 1.08178 | EQ 1.08591 | giá ở 73% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 CHoCH tăng qua 1.08719 lúc 09/12 18:00
   H1 BOS tăng qua 1.08944 lúc 10/12 04:00
@@ -42,8 +42,8 @@ H1 xu hướng: GIẢM
   M15 CẦU phía dưới: 1.08038 – 1.08050 (tạo 04/12 20:00)
 Đỉnh/đáy 24h: 1.09004 / 1.08178
 ===== GBPUSD =====
-Nến cuối: 10/12 18:00 (giờ VN) | Giá: 1.30341
-ATR14: H4=0.00271 H1=0.00111 M15=0.00070
+Nến cuối: 10/12 18:15 (giờ VN) | Giá: 1.30337
+ATR14: H4=0.00271 H1=0.00111 M15=0.00064
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 1.30163 lúc 01/12 23:00
   H4 BOS giảm qua 1.30113 lúc 03/12 07:00
