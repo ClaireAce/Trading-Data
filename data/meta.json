@@ -1,5 +1,5 @@
 {
-  "fetched_utc": "2026-12-10T11:05:41.291364+00:00",
+  "fetched_utc": "2026-12-10T11:13:34.814611+00:00",
   "errors": [
     "gold spot: gold-api: HTTP Error 404: Not Found; stooq: HTTP Error 404: Not Found"
   ]
