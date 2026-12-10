@@ -1,7 +1,6 @@
 {
-  "fetched_utc": "2026-12-10T06:45:31.731782+00:00",
-  "errors": [],
-  "gold_spot": 3777.399902,
-  "gold_future_last": 3799.39990234375,
-  "gold_offset_future_minus_spot": 22.0
+  "fetched_utc": "2026-12-10T09:30:00.769228+00:00",
+  "errors": [
+    "gold spot: gold-api: HTTP Error 404: Not Found; stooq: HTTP Error 404: Not Found"
+  ]
 }
