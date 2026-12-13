@@ -1,4 +1,4 @@
-Dữ liệu lấy lúc (UTC): 2026-12-12T03:58:56.926659+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-13T21:05:31.783106+00:00 | lỗi: []
 ===== XAUUSD =====
 Nến cuối: 12/12 04:45 (giờ VN) | Giá: 3,731.42 (đã trừ offset GC-spot 12.28)
 ATR14: H4=58.27 H1=19.65 M15=6.04
@@ -58,4 +58,6 @@ H1 xu hướng: TĂNG
   M15 CUNG phía trên: 1.30134 – 1.30331 (tạo 10/12 20:15)
 Đỉnh/đáy 24h: 1.29734 / 1.28979
 ===== TIN ĐỎ (USD/EUR/GBP) 48h tới, giờ VN =====
-Không có tin đỏ USD/EUR/GBP trong 48h tới.
+Tue 15/12 14:00 GBP Unemployment Rate | dự báo 4.6% | trước 4.6%
+Tue 15/12 20:30 USD Core PPI m/m | dự báo 0.2% | trước 0.3%
+Tue 15/12 20:30 USD PPI m/m | dự báo -0.2% | trước 0.3%
