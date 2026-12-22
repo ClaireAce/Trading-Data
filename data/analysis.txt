@@ -1,27 +1,27 @@
-Dữ liệu lấy lúc (UTC): 2026-12-22T21:45:38.887169+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-22T23:05:53.098298+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 23/12 04:30 (giờ VN) | Giá: 3,597.24 (đã trừ offset GC-spot 15.56)
-ATR14: H4=24.46 H1=14.46 M15=4.26
+Nến cuối: 23/12 04:45 (giờ VN) | Giá: 3,603.11 (đã trừ offset GC-spot 12.69)
+ATR14: H4=24.46 H1=14.46 M15=4.17
 H4 xu hướng: GIẢM
-  H4 BOS tăng qua 3,810.74 lúc 10/12 03:00
-  H4 CHoCH giảm qua 3,724.44 lúc 10/12 23:00
-  H4 BOS giảm qua 3,657.74 lúc 16/12 19:00
-  H4 BOS giảm qua 3,628.64 lúc 21/12 23:00
-  Swing H4 gần nhất: đỉnh 3,692.44 | đáy 3,568.34 | EQ 3,630.39 | giá ở 23% (>50 premium, <50 discount)
+  H4 BOS tăng qua 3,813.61 lúc 10/12 03:00
+  H4 CHoCH giảm qua 3,727.31 lúc 10/12 23:00
+  H4 BOS giảm qua 3,660.61 lúc 16/12 19:00
+  H4 BOS giảm qua 3,631.51 lúc 21/12 23:00
+  Swing H4 gần nhất: đỉnh 3,695.31 | đáy 3,571.21 | EQ 3,633.26 | giá ở 26% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
-  H1 CHoCH giảm qua 3,646.04 lúc 21/12 17:00
-  H1 BOS giảm qua 3,641.94 lúc 21/12 19:00
-  H1 BOS giảm qua 3,613.84 lúc 22/12 09:00
-  H1 CUNG phía trên: 3,774.44 – 3,842.44 (tạo 10/12 20:00)
-  H1 CUNG phía trên: 4,032.74 – 4,039.74 (tạo 11/11 19:00)
-  H1 CẦU phía dưới: 3,477.14 – 3,542.44 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,641.64 – 3,648.34 (tạo 21/12 20:15)
-  M15 CUNG phía trên: 3,700.74 – 3,713.84 (tạo 18/12 09:00)
-  M15 CẦU phía dưới: 3,589.44 – 3,594.14 (tạo 23/12 03:15)
-Đỉnh/đáy 24h: 3,630.84 / 3,568.34
+  H1 CHoCH giảm qua 3,648.91 lúc 21/12 17:00
+  H1 BOS giảm qua 3,644.81 lúc 21/12 19:00
+  H1 BOS giảm qua 3,616.71 lúc 22/12 09:00
+  H1 CUNG phía trên: 3,777.31 – 3,845.31 (tạo 10/12 20:00)
+  H1 CUNG phía trên: 4,035.61 – 4,042.61 (tạo 11/11 19:00)
+  H1 CẦU phía dưới: 3,480.01 – 3,545.31 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,644.51 – 3,651.21 (tạo 21/12 20:15)
+  M15 CUNG phía trên: 3,703.61 – 3,716.71 (tạo 18/12 09:00)
+  M15 CẦU phía dưới: 3,592.31 – 3,597.01 (tạo 23/12 03:15)
+Đỉnh/đáy 24h: 3,633.71 / 3,571.21
 ===== EURUSD =====
-Nến cuối: 23/12 04:45 (giờ VN) | Giá: 1.07032
-ATR14: H4=0.00200 H1=0.00109 M15=0.00016
+Nến cuối: 23/12 06:00 (giờ VN) | Giá: 1.07032
+ATR14: H4=0.00203 H1=0.00090 M15=0.00021
 H4 xu hướng: GIẢM
   H4 BOS tăng qua 1.08814 lúc 09/12 19:00
   H4 CHoCH giảm qua 1.08178 lúc 10/12 19:00
@@ -41,8 +41,8 @@ H1 xu hướng: TĂNG
   M15 CẦU phía dưới: 1.06815 – 1.06883 (tạo 22/12 14:30)
 Đỉnh/đáy 24h: 1.07216 / 1.06781
 ===== GBPUSD =====
-Nến cuối: 23/12 04:45 (giờ VN) | Giá: 1.27939
-ATR14: H4=0.00233 H1=0.00124 M15=0.00026
+Nến cuối: 23/12 06:00 (giờ VN) | Giá: 1.27939
+ATR14: H4=0.00239 H1=0.00109 M15=0.00039
 H4 xu hướng: GIẢM
   H4 CHoCH giảm qua 1.29724 lúc 10/12 19:00
   H4 BOS giảm qua 1.28979 lúc 14/12 11:00
