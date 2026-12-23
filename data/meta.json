@@ -1,7 +1,7 @@
 {
-  "fetched_utc": "2026-12-23T11:05:41.048228+00:00",
+  "fetched_utc": "2026-12-23T11:15:43.092351+00:00",
   "errors": [],
-  "gold_spot": 3608.199951,
-  "gold_future_last": 3620.39990234375,
+  "gold_spot": 3609.199951,
+  "gold_future_last": 3621.39990234375,
   "gold_offset_future_minus_spot": 12.2
 }
