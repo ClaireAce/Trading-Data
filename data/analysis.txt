@@ -1,51 +1,51 @@
-Dữ liệu lấy lúc (UTC): 2026-12-28T11:45:42.847862+00:00 | lỗi: []
+Dữ liệu lấy lúc (UTC): 2026-12-28T16:22:09.802242+00:00 | lỗi: []
 ===== XAUUSD =====
-Nến cuối: 28/12 18:30 (giờ VN) | Giá: 3,596.74 (đã trừ offset GC-spot 14.06)
-ATR14: H4=25.51 H1=17.33 M15=4.98
+Nến cuối: 28/12 23:00 (giờ VN) | Giá: 3,593.77 (đã trừ offset GC-spot 12.63)
+ATR14: H4=23.95 H1=13.29 M15=8.64
 H4 xu hướng: GIẢM
-  H4 BOS tăng qua 3,812.24 lúc 10/12 03:00
-  H4 CHoCH giảm qua 3,725.94 lúc 10/12 23:00
-  H4 BOS giảm qua 3,659.24 lúc 16/12 19:00
-  H4 BOS giảm qua 3,630.14 lúc 21/12 23:00
-  Swing H4 gần nhất: đỉnh 3,649.34 | đáy 3,583.44 | EQ 3,616.39 | giá ở 20% (>50 premium, <50 discount)
+  H4 BOS tăng qua 3,813.67 lúc 10/12 03:00
+  H4 CHoCH giảm qua 3,727.37 lúc 10/12 23:00
+  H4 BOS giảm qua 3,660.67 lúc 16/12 19:00
+  H4 BOS giảm qua 3,631.57 lúc 21/12 23:00
+  Swing H4 gần nhất: đỉnh 3,650.77 | đáy 3,581.47 | EQ 3,616.12 | giá ở 18% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
-  H1 BOS giảm qua 3,582.84 lúc 23/12 20:00
-  H1 CHoCH tăng qua 3,614.54 lúc 24/12 03:00
-  H1 CHoCH giảm qua 3,607.34 lúc 28/12 09:00
-  H1 CUNG phía trên: 3,775.94 – 3,843.94 (tạo 10/12 20:00)
-  H1 CUNG phía trên: 4,034.24 – 4,041.24 (tạo 11/11 19:00)
-  H1 CẦU phía dưới: 3,478.64 – 3,543.94 (tạo 26/11 00:00)
-  M15 CUNG phía trên: 3,624.04 – 3,639.74 (tạo 28/12 08:15)
-  M15 CUNG phía trên: 3,702.24 – 3,715.34 (tạo 18/12 09:00)
-Đỉnh/đáy 24h: 3,649.34 / 3,583.44
+  H1 BOS giảm qua 3,584.27 lúc 23/12 20:00
+  H1 CHoCH tăng qua 3,615.97 lúc 24/12 03:00
+  H1 CHoCH giảm qua 3,608.77 lúc 28/12 09:00
+  H1 CUNG phía trên: 3,777.37 – 3,845.37 (tạo 10/12 20:00)
+  H1 CUNG phía trên: 4,035.67 – 4,042.67 (tạo 11/11 19:00)
+  H1 CẦU phía dưới: 3,480.07 – 3,545.37 (tạo 26/11 00:00)
+  M15 CUNG phía trên: 3,625.47 – 3,641.17 (tạo 28/12 08:15)
+  M15 CUNG phía trên: 3,703.67 – 3,716.77 (tạo 18/12 09:00)
+Đỉnh/đáy 24h: 3,650.77 / 3,581.47
 ===== EURUSD =====
-Nến cuối: 28/12 18:30 (giờ VN) | Giá: 1.06792
-ATR14: H4=0.00160 H1=0.00122 M15=0.00054
+Nến cuối: 28/12 23:15 (giờ VN) | Giá: 1.06769
+ATR14: H4=0.00163 H1=0.00115 M15=0.00053
 H4 xu hướng: GIẢM
   H4 CHoCH giảm qua 1.08178 lúc 10/12 19:00
   H4 BOS giảm qua 1.07585 lúc 14/12 19:00
   H4 BOS giảm qua 1.07285 lúc 16/12 15:00
   H4 BOS giảm qua 1.06781 lúc 23/12 19:00
-  Swing H4 gần nhất: đỉnh 1.07158 | đáy 1.06758 | EQ 1.06958 | giá ở 9% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.07158 | đáy 1.06701 | EQ 1.06929 | giá ở 15% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
-  H1 BOS tăng qua 1.07135 lúc 25/12 14:00
   H1 CHoCH giảm qua 1.06975 lúc 28/12 08:00
   H1 BOS giảm qua 1.06781 lúc 28/12 15:00
+  H1 BOS giảm qua 1.06758 lúc 28/12 21:00
   H1 CUNG phía trên: 1.07158 – 1.07158 (tạo 25/12 14:00)
   H1 CUNG phía trên: 1.09111 – 1.09242 (tạo 01/12 19:00)
   H1 CUNG phía trên: 1.09999 – 1.10084 (tạo 23/11 14:00)
   M15 CUNG phía trên: 1.07388 – 1.07469 (tạo 18/12 13:45)
   M15 CUNG phía trên: 1.08554 – 1.08731 (tạo 10/12 20:15)
-Đỉnh/đáy 24h: 1.07158 / 1.06758
+Đỉnh/đáy 24h: 1.07158 / 1.06701
 ===== GBPUSD =====
-Nến cuối: 28/12 18:30 (giờ VN) | Giá: 1.27706
-ATR14: H4=0.00221 H1=0.00125 M15=0.00068
+Nến cuối: 28/12 23:15 (giờ VN) | Giá: 1.27714
+ATR14: H4=0.00220 H1=0.00141 M15=0.00083
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.28139 lúc 16/12 11:00
   H4 BOS giảm qua 1.27593 lúc 22/12 11:00
   H4 BOS giảm qua 1.27439 lúc 23/12 19:00
   H4 BOS giảm qua 1.27720 lúc 28/12 07:00
-  Swing H4 gần nhất: đỉnh 1.28227 | đáy 1.27525 | EQ 1.27876 | giá ở 26% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.28227 | đáy 1.27525 | EQ 1.27876 | giá ở 27% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 CHoCH giảm qua 1.27786 lúc 23/12 10:00
   H1 CHoCH tăng qua 1.27797 lúc 24/12 18:00
@@ -57,6 +57,6 @@ H1 xu hướng: GIẢM
   M15 CUNG phía trên: 1.28470 – 1.28508 (tạo 16/12 05:45)
   M15 CUNG phía trên: 1.28655 – 1.28715 (tạo 14/12 23:15)
   M15 CẦU phía dưới: 1.27457 – 1.27481 (tạo 24/12 03:00)
-Đỉnh/đáy 24h: 1.27998 / 1.27525
+Đỉnh/đáy 24h: 1.27982 / 1.27525
 ===== TIN ĐỎ (USD/EUR/GBP) 48h tới, giờ VN =====
 Không có tin đỏ USD/EUR/GBP trong 48h tới.
