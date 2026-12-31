@@ -1,4 +1,4 @@
-Dữ liệu lấy lúc (UTC): 2026-12-31T23:30:40.274602+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
+Dữ liệu lấy lúc (UTC): 2026-12-31T23:45:33.582140+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
 ===== XAUUSD =====
 Nến cuối: 01/01 04:45 (giờ VN) | Giá: 3,588.90
 ATR14: H4=28.94 H1=15.06 M15=4.94
