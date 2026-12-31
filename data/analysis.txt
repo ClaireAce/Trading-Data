@@ -1,13 +1,13 @@
-Dữ liệu lấy lúc (UTC): 2026-12-31T21:15:36.209783+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
+Dữ liệu lấy lúc (UTC): 2026-12-31T21:30:46.573968+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
 ===== XAUUSD =====
-Nến cuối: 01/01 03:00 (giờ VN) | Giá: 3,587.80
-ATR14: H4=28.41 H1=15.06 M15=6.31
+Nến cuối: 01/01 04:00 (giờ VN) | Giá: 3,584.80
+ATR14: H4=28.83 H1=14.56 M15=5.59
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 3,673.30 lúc 16/12 19:00
   H4 BOS giảm qua 3,644.20 lúc 21/12 23:00
   H4 BOS giảm qua 3,594.10 lúc 29/12 19:00
   H4 CHoCH tăng qua 3,583.00 lúc 31/12 19:00
-  Swing H4 gần nhất: đỉnh 3,606.00 | đáy 3,519.40 | EQ 3,562.70 | giá ở 79% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 3,606.00 | đáy 3,519.40 | EQ 3,562.70 | giá ở 76% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 CHoCH giảm qua 3,541.30 lúc 30/12 19:00
   H1 CHoCH tăng qua 3,570.00 lúc 31/12 09:00
@@ -21,14 +21,14 @@ H1 xu hướng: TĂNG
   M15 CẦU phía dưới: 3,519.40 – 3,530.60 (tạo 31/12 08:00)
 Đỉnh/đáy 24h: 3,606.00 / 3,519.40
 ===== EURUSD =====
-Nến cuối: 01/01 04:00 (giờ VN) | Giá: 1.05419
-ATR14: H4=0.00219 H1=0.00139 M15=0.00035
+Nến cuối: 01/01 04:30 (giờ VN) | Giá: 1.05430
+ATR14: H4=0.00219 H1=0.00140 M15=0.00027
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.07585 lúc 14/12 19:00
   H4 BOS giảm qua 1.07285 lúc 16/12 15:00
   H4 BOS giảm qua 1.06781 lúc 23/12 19:00
   H4 BOS giảm qua 1.06667 lúc 29/12 11:00
-  Swing H4 gần nhất: đỉnh 1.06123 | đáy 1.05396 | EQ 1.05760 | giá ở 3% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.06123 | đáy 1.05396 | EQ 1.05760 | giá ở 5% (>50 premium, <50 discount)
 H1 xu hướng: GIẢM
   H1 BOS giảm qua 1.05988 lúc 31/12 08:00
   H1 BOS giảm qua 1.05887 lúc 31/12 14:00
@@ -41,14 +41,14 @@ H1 xu hướng: GIẢM
   M15 CUNG phía trên: 1.07388 – 1.07469 (tạo 18/12 13:45)
 Đỉnh/đáy 24h: 1.06123 / 1.05396
 ===== GBPUSD =====
-Nến cuối: 01/01 04:00 (giờ VN) | Giá: 1.26680
-ATR14: H4=0.00282 H1=0.00168 M15=0.00042
+Nến cuối: 01/01 04:30 (giờ VN) | Giá: 1.26675
+ATR14: H4=0.00282 H1=0.00168 M15=0.00035
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.27593 lúc 22/12 11:00
   H4 BOS giảm qua 1.27439 lúc 23/12 19:00
   H4 BOS giảm qua 1.27720 lúc 28/12 07:00
   H4 BOS giảm qua 1.27525 lúc 29/12 23:00
-  Swing H4 gần nhất: đỉnh 1.27273 | đáy 1.26629 | EQ 1.26951 | giá ở 8% (>50 premium, <50 discount)
+  Swing H4 gần nhất: đỉnh 1.27273 | đáy 1.26629 | EQ 1.26951 | giá ở 7% (>50 premium, <50 discount)
 H1 xu hướng: TĂNG
   H1 BOS giảm qua 1.26978 lúc 31/12 08:00
   H1 BOS giảm qua 1.26871 lúc 31/12 14:00
