@@ -1,7 +1,7 @@
-Dữ liệu lấy lúc (UTC): 2027-01-01T03:43:39.450252+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
+Dữ liệu lấy lúc (UTC): 2027-01-01T06:05:39.512504+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
 ===== XAUUSD =====
 Nến cuối: 01/01 04:45 (giờ VN) | Giá: 3,588.90
-ATR14: H4=28.94 H1=15.05 M15=4.93
+ATR14: H4=28.94 H1=15.06 M15=4.94
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 3,673.30 lúc 16/12 19:00
   H4 BOS giảm qua 3,644.20 lúc 21/12 23:00
@@ -21,8 +21,8 @@ H1 xu hướng: TĂNG
   M15 CẦU phía dưới: 3,519.40 – 3,530.60 (tạo 31/12 08:00)
 Đỉnh/đáy 24h: 3,606.00 / 3,519.40
 ===== EURUSD =====
-Nến cuối: 01/01 10:15 (giờ VN) | Giá: 1.05519
-ATR14: H4=0.00201 H1=0.00120 M15=0.00031
+Nến cuối: 01/01 11:15 (giờ VN) | Giá: 1.05519
+ATR14: H4=0.00194 H1=0.00110 M15=0.00026
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.07585 lúc 14/12 19:00
   H4 BOS giảm qua 1.07285 lúc 16/12 15:00
@@ -42,8 +42,8 @@ H1 xu hướng: GIẢM
   M15 CẦU phía dưới: 1.05374 – 1.05419 (tạo 01/01 05:00)
 Đỉnh/đáy 24h: 1.06123 / 1.05374
 ===== GBPUSD =====
-Nến cuối: 01/01 10:30 (giờ VN) | Giá: 1.26669
-ATR14: H4=0.00255 H1=0.00138 M15=0.00035
+Nến cuối: 01/01 11:30 (giờ VN) | Giá: 1.26669
+ATR14: H4=0.00243 H1=0.00130 M15=0.00026
 H4 xu hướng: GIẢM
   H4 BOS giảm qua 1.27593 lúc 22/12 11:00
   H4 BOS giảm qua 1.27439 lúc 23/12 19:00
