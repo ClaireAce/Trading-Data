@@ -1,7 +1,7 @@
-Dữ liệu lấy lúc (UTC): 2027-01-01T11:15:34.242614+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
+Dữ liệu lấy lúc (UTC): 2027-01-01T11:30:45.894213+00:00 | lỗi: ['gold spot: single positional indexer is out-of-bounds']
 ===== XAUUSD =====
 Nến cuối: 01/01 04:45 (giờ VN) | Giá: 3,588.90
-ATR14: H4=28.94 H1=15.06 M15=4.94
+ATR14: H4=28.94 H1=15.05 M15=4.93
 H4 xu hướng: TĂNG
   H4 BOS giảm qua 3,673.30 lúc 16/12 19:00
   H4 BOS giảm qua 3,644.20 lúc 21/12 23:00
